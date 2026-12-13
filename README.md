@@ -1,4 +1,4 @@
-# Aslida — UTOPIA jamoasi
+# Truvi — UTOPIA jamoasi
 
 Lumora × Samsung IT Case Competition · Case C "Trusted Recreation Information" · Toshkent, 13-dekabr 2026.
 
@@ -12,9 +12,9 @@ Lumora × Samsung IT Case Competition · Case C "Trusted Recreation Information"
 
 `index.html` yolg’iz yuborilsa, faqat matn chiqadi, chunki u `assets` papkasidan foydalanadi. Do’stlarga shularni yuboring, ular yolg’iz ochiladi va internet kerak emas:
 
-- `Aslida_pitch_deck.html` — butun prezentatsiya. Prototip S4 ichida va "alohida ochish" havolasida.
-- `Aslida_pitch_deck_RU.html` — o’sha prezentatsiya, ruscha ochiladi (`index_ru.html` ning bitta faylli versiyasi).
-- `Aslida_app.html` — faqat prototip.
+- `Truvi_pitch_deck.html` — butun prezentatsiya. Prototip S4 ichida va "alohida ochish" havolasida.
+- `Truvi_pitch_deck_RU.html` — o’sha prezentatsiya, ruscha ochiladi (`index_ru.html` ning bitta faylli versiyasi).
+- `Truvi_app.html` — faqat prototip.
 
 Tillar: `L` tugmasi UZ → EN → RU almashtiradi. Ruscha matnlar `tools/ru_deck.json` da; o’zgartirgach `python tools/add_ru.py`, keyin `python tools/build_single.py`.
 Suratlar (`assets/img/`) ChatGPT’da yaratilgan, demo uchun; fayl bo’lmasa, SVG chizma ko’rinadi.
@@ -27,7 +27,7 @@ Kod o’zgarsa, ularni qayta yig’ish uchun: `python tools/build_single.py`
 |---|---|
 | `index.html` | Pitch deck: 10 slayd + savol-javob uchun 6 ta ilova (A1–A6) |
 | `app/index.html` | Jonli prototip: Nodiraning bitta dam olish kuni, 16 qadam |
-| `Aslida_UTOPIA_deck.pdf` | Deck’ning 16 sahifali PDF nusxasi (zaxira / topshirish uchun) |
+| `Truvi_UTOPIA_deck.pdf` | Deck’ning 16 sahifali PDF nusxasi (zaxira / topshirish uchun) |
 | `screenshots/` | Prototipning 16 qadami, rasm ko’rinishida |
 | `PLAN.md` | To’liq reja: pitch matni (11), savol-javob (12), nazorat ro’yxati (13) |
 

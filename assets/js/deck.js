@@ -23,7 +23,7 @@
 
   /* ---------- statik to'ldirish ---------- */
   $$('.sh-logo').forEach((el) => A.logo.mount(el, { inline: true }));
-  const s1Root = A.logo.mount($('#s1Logo'), { tagline: 'Not the ad. The reality.', taglineUz: 'Reklamada emas. Aslida qanday.', taglineRu: 'Не как в рекламе. Как на самом деле.' });
+  const s1Root = A.logo.mount($('#s1Logo'), { tagline: 'Not the ad. The reality.', taglineUz: 'Reklama emas. Haqiqat.', taglineRu: 'Не реклама. Реальность.' });
   const s10Root = A.logo.mount($('#s10Logo'), { inline: true });
   $('#pvToday').innerHTML = A.photo('pool', 'bad', { time: '13.12.2026 10:42', alt: 'Pool today: closed for repairs' });
   $('#pvAd').innerHTML = A.photo('pool', 'ad', { ad: true, alt: 'Pool in the advert' });

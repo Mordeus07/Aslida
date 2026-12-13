@@ -561,7 +561,7 @@
   } else {
     go(1, 'jump');
     const sScope = new A.Scope();
-    const root = A.logo.mount(splash, { tagline: 'Reklamada emas. Aslida qanday.' });
+    const root = A.logo.mount(splash, { tagline: 'Reklama emas. Haqiqat.' });
     A.logo.play(root, sScope, { short: true, delay: 150 });
     const close = (e) => {
       if (splash.hidden) return;
