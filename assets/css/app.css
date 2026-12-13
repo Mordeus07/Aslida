@@ -392,7 +392,7 @@ body { color: var(--on-dark); overflow: hidden; }
 
 /* Kamera */
 .cam-body { padding: 14px 14px 18px; display: flex; flex-direction: column; }
-.vf { position: relative; height: 430px; border-radius: 22px; overflow: hidden; font-size: 13px; }
+.vf { position: relative; height: 300px; border-radius: 22px; overflow: hidden; font-size: 13px; }
 .vf .photo { position: absolute; inset: 0; }
 .vf .frame { position: absolute; inset: 16px; z-index: 3; color: #fff; pointer-events: none; }
 .vf .frame svg { width: 100%; height: 100%; }
@@ -499,3 +499,12 @@ body { color: var(--on-light); }
 .splash { background: #fff; }
 .splash .lg { color: var(--on-light); }
 .splash .lg-tag { color: var(--on-light-muted); }
+
+/* Surat pasporti (C2PA) — kamera ekrani */
+.passport { margin-top: 10px; padding: 12px 14px; border-radius: 16px; background: #0E1F19; border: 1px solid rgb(33 199 122 / .35); color: var(--on-dark); }
+.pp-h { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .08em; color: var(--brand-soft); }
+.pp-h b { display: inline-flex; align-items: center; gap: 4px; font-family: var(--font-sans, inherit); letter-spacing: 0; font-size: 11.5px; color: var(--brand); }
+.pp-h b svg { width: 13px; height: 13px; }
+.pp-g { margin-top: 8px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 12px; }
+.pp-g small { display: block; font-size: 10.5px; color: var(--on-dark-muted); }
+.pp-g p { font-size: 12.5px; font-weight: 600; color: var(--on-dark); margin-top: 1px; }

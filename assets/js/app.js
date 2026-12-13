@@ -94,8 +94,8 @@
       <div class="in"><h4>${v.name}</h4><div class="big-score"><b class="${win ? 'good-t' : 'low-t'}">${v.score}%</b><span>va’da<br>bajarilgan</span></div>
       <span class="gap ${win ? 'good' : 'low'}">Reality gap ${v.gap}%</span>
       ${rows.map((r) => `<div class="crow"><small>${r[0]}</small><p class="${r[2] || ''}">${r[1]}</p></div>`).join('')}</div></div>`;
-    const ra = [['Hovuz', '✓ 42/47 tasdiq', 'good-t'], ['Xona', '✓ 45/47 rasmdagidek', 'good-t'], ['Narx', '1 500 000 ✓', 'good-t'], ['Gavjumlik', 'O’rtacha · 58%'], ['Oxirgi tasdiq', '3 soat oldin']];
-    const rb = [['Hovuz', '✗ 9/21 tasdiq', 'low-t'], ['Xona', '✗ 14/38 mos', 'low-t'], ['Narx', '<s>1 300 000</s> → 1 650 000', 'mid-t'], ['Gavjumlik', 'Yuqori · 84%'], ['Oxirgi tasdiq', '2 kun oldin', 'mid-t']];
+    const ra = [['Hovuz', '✓ 42/47 tasdiq', 'good-t'], ['Xona', '✓ 45/47 rasmdagidek', 'good-t'], ['Narx', '1 500 000 ✓', 'good-t'], ['Surat pasporti', '✓ imzo to’g’ri', 'good-t'], ['Oxirgi tasdiq', '3 soat oldin']];
+    const rb = [['Hovuz', '✗ 9/21 tasdiq', 'low-t'], ['Xona', '✗ 14/38 mos', 'low-t'], ['Narx', '<s>1 300 000</s> → 1 650 000', 'mid-t'], ['Reklama surati', '✗ AI bilan tahrirlangan', 'low-t'], ['Oxirgi tasdiq', '2 kun oldin', 'mid-t']];
     return `<div class="body"><p class="k">Solishtirish</p><h2 class="h2">Reklama ↔ bugun</h2><p class="muted" style="font-size:13px;margin-top:4px">Tutqichni suring: chapda reklama, o’ngda mehmon surati.</p>
       <div class="cmp">${col(a, 'pool', 'today', 50, true, ra, false)}${col(bb, 'room', 'bad', b === 4 ? 86 : 14, false, rb, b === 4)}</div>
       <div class="ai-note">${I.spark}<p><b>AI xulosa:</b> Ko’rfaz Oromgohi va’dalarini bajaradi. Moviy To’lqinda xona va narx bo’yicha shikoyat ko’p.</p></div></div>
@@ -158,7 +158,10 @@
   R.camera = () => `<div class="body cam-body"><div class="vf">${A.photo('pool', 'bad', { time: '19.12.2026 10:42' })}
     <div class="frame" aria-hidden="true"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i></div>
     <span class="rec"><i class="livedot" style="background:var(--coral);box-shadow:none"></i>ILOVA KAMERASI</span><i class="scanline"></i><i class="flash"></i></div>
-    <div class="airesult"><span class="ic">${I.check}</span><div><b>Tasdiqlandi: hovuzda suv yo’q</b><small>AI ishonchi 97% · surat ilova kamerasida, imzolangan vaqt bilan</small></div></div></div>
+    <div class="airesult"><span class="ic">${I.check}</span><div><b>Tasdiqlandi: hovuzda suv yo’q</b><small>AI ishonchi 97% · surat ilova kamerasida olingan</small></div></div>
+    <div class="passport"><div class="pp-h"><span>SURAT PASPORTI · C2PA</span><b>${I.check} imzo to’g’ri</b></div>
+      <div class="pp-g"><div><small>Vaqt</small><p>19.12.2026 · 10:42:07</p></div><div><small>Joy</small><p>Maskandan 40 m</p></div>
+      <div><small>Qurilma</small><p>Galaxy A55 · ilova kamerasi</p></div><div><small>Tahrir</small><p>Yo’q · AI yaratmagan</p></div></div></div></div>
     <div class="dock"><button class="btn primary" data-hot>Isbotni yuborish ${I.arrow}</button></div>`;
 
   R.refund = () => `<div class="body refund-body"><div class="okc big">${CHECK_DRAW}</div><p class="k" style="margin-top:16px">Kafolat ishladi</p>
@@ -280,8 +283,10 @@
     s.anim($('.vf .flash', el), [{ opacity: 0 }, { opacity: 0.9 }, { opacity: 0 }], { delay: 500, duration: 240, fill: 'none' });
     s.anim($('.vf .photo', el), [{ transform: 'scale(1.03)' }, { transform: 'none' }], { delay: 500, duration: 400 });
     s.anim(stamp, [{ opacity: 0 }, { opacity: 1 }], { delay: 700, duration: 300 });
-    s.anim($('.vf .scanline', el), [{ opacity: 1, transform: 'translateY(0)' }, { opacity: 1, transform: 'translateY(428px)' }], { delay: 900, duration: 1200, easing: E.inOut, fill: 'none' });
+    s.anim($('.vf .scanline', el), [{ opacity: 1, transform: 'translateY(0)' }, { opacity: 1, transform: 'translateY(298px)' }], { delay: 900, duration: 1200, easing: E.inOut, fill: 'none' });
     A.popIn(s, [$('.airesult', el)], { delay: 2150, from: 0.85 });
+    up(s, [$('.passport', el)], { delay: 2450, y: 10 });
+    up(s, $$('.passport .pp-g > div', el), { delay: 2650, stagger: 90, y: 6 });
   };
   ENTER[14] = (s, el) => {
     const okc = $('.okc', el);

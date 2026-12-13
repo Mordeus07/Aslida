@@ -353,3 +353,7 @@ html.ov .stage { background: #E6EBE8; }
 .b3, .b4, .rk, .sw-old, .atab, .formula, .layers, .src, .asm { box-shadow: 0 0 0 1px var(--line-light), var(--shadow-1); }
 .b4.hl { box-shadow: inset 0 0 0 2px var(--brand); }
 .flash { background: var(--brand-tint); }
+
+/* 5-slayd: surat pasporti kartasi */
+.s5 .why.pp-call { padding: 14px 18px; border-radius: 16px; background: var(--brand-tint); border: 1px solid rgb(33 199 122 / .35); color: var(--on-light); }
+.s5 .why.pp-call b { color: var(--brand-deep); }
