@@ -1,0 +1,65 @@
+/* Aslida — umumiy asos */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+h1, h2, h3, h4, p, ul, ol, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+img, svg { display: block; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; border-radius: 6px; }
+
+.mono { font-family: var(--font-mono); font-weight: 500; text-transform: uppercase; letter-spacing: .12em; }
+.tnum { font-variant-numeric: tabular-nums; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* So'zlarga bo'lingan sarlavha (kinetic typography) */
+.w { display: inline-block; overflow: hidden; vertical-align: top; padding: 0 .02em .12em; margin: 0 -.02em -.12em; }
+.wi { display: inline-block; will-change: auto; }
+
+/* Chizilib chiqadigan chiziq: tabiiy holat = to'liq chizilgan */
+.draw { stroke-dasharray: 1; stroke-dashoffset: 0; }
+
+/* Surat (SVG sahna) va muhr */
+.photo { position: relative; overflow: hidden; background: #CDD6D2; isolation: isolate; }
+.photo > svg, .photo > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.stamp {
+  position: absolute; left: 0; right: 0; bottom: 0; z-index: 2;
+  display: flex; gap: .7em; align-items: center; flex-wrap: nowrap; white-space: nowrap; overflow: hidden;
+  padding: 2.2em .9em .7em;
+  font-family: var(--font-mono); font-size: .62em; letter-spacing: .06em; color: #fff;
+  background: linear-gradient(to top, rgb(0 0 0 / .62), rgb(0 0 0 / 0));
+}
+.stamp b { color: var(--brand-soft); font-weight: 500; }
+.adtag {
+  position: absolute; top: .7em; left: .7em; z-index: 2;
+  font-family: var(--font-mono); font-size: .62em; letter-spacing: .12em; font-weight: 600;
+  color: #fff; background: rgb(0 0 0 / .45); border: 1px solid rgb(255 255 255 / .35);
+  padding: .35em .6em; border-radius: 999px; backdrop-filter: blur(6px);
+}
+.livedot { display: inline-block; width: .55em; height: .55em; border-radius: 50%; background: var(--brand); box-shadow: 0 0 0 .2em rgb(33 199 122 / .25); }
+
+/* ---------- Logotip ---------- */
+.lg { position: relative; display: inline-flex; flex-direction: column; align-items: center; color: var(--on-dark); line-height: 1; }
+.lg--light { color: var(--on-light); }
+.lg-row { display: flex; flex-direction: column; align-items: center; gap: .14em; }
+.lg--inline .lg-row { flex-direction: row; gap: .26em; }
+.lg-markwrap { position: relative; display: block; width: 1.02em; height: 1.02em; flex: none; }
+.lg--inline .lg-markwrap { width: .92em; height: .92em; }
+.lg-mark { width: 100%; height: 100%; overflow: visible; }
+.lg-mark .lg-dot { transform-box: fill-box; transform-origin: center; }
+.lg-word {
+  display: inline-flex; overflow: hidden; font-family: var(--font-display); font-weight: 800;
+  letter-spacing: -.045em; line-height: 1; padding: .04em .06em .14em; margin-bottom: -.14em;
+}
+.lg-l { display: inline-block; }
+.lg-i { position: relative; }
+.lg-idot { position: absolute; left: 50%; top: .07em; width: .2em; height: .2em; margin-left: -.1em; border-radius: 50%; background: var(--brand); }
+.lg-tag { margin-top: .55em; font-size: .21em; font-weight: 500; letter-spacing: -.01em; color: var(--on-dark-muted); text-align: center; }
+.lg--light .lg-tag { color: var(--on-light-muted); }
+.lg-flash { position: absolute; left: 50%; top: 40%; width: 260%; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(255 255 255 / .95), rgb(255 255 255 / 0)); opacity: 0; pointer-events: none; }

@@ -1,0 +1,46 @@
+/* Aslida — dizayn tokenlari (PLAN.md 4-bo'lim). Deck va prototip uchun umumiy. */
+:root {
+  /* to'q mavzu */
+  --ink-900:#07130F; --ink-800:#0C1F19; --ink-700:#12302A; --ink-600:#1A4238;
+  --on-dark:#EEF4F0; --on-dark-muted:#9DB0A8; --line-dark:rgb(255 255 255 / .10);
+  /* yorug' mavzu */
+  --paper:#FFFFFF; --paper-2:#F2F4F3; --paper-3:#E2E7E4; --card:#FFFFFF;
+  --on-light:#0B1A15; --on-light-muted:#55635D; --line-light:rgb(11 26 21 / .12);
+  /* brend va ma'no */
+  --brand:#21C77A; --brand-deep:#0E7A4B; --brand-soft:#BFF3D8; --brand-tint:#E4F8EE;
+  --amber:#FFB23E; --amber-deep:#9A5B00; --amber-tint:#FFF1DA;
+  --coral:#FF5D4F; --coral-deep:#B42318; --coral-tint:#FFE6E3;
+  --sky:#6CC6FF; --sky-deep:#1F6E9E;
+  /* shakl */
+  --shell-radius:32px; --panel-radius:22px; --chip-radius:999px; --gap:10px;
+  /* soya (yorug'lik tepadan) */
+  --shadow-1:0 1px 2px rgb(0 0 0 / .06), 0 1px 1px rgb(0 0 0 / .04);
+  --shadow-2:0 4px 12px rgb(0 0 0 / .10), 0 2px 4px rgb(0 0 0 / .06);
+  --shadow-3:0 16px 40px rgb(0 0 0 / .22), 0 4px 12px rgb(0 0 0 / .10);
+  /* z-index */
+  --z-base:1; --z-sticky:10; --z-overlay:50; --z-sheet:60; --z-toast:70; --z-hud:90;
+  /* harakat: ilova */
+  --t-instant:0ms; --t-micro:120ms; --t-short:200ms; --t-medium:280ms; --t-long:450ms;
+  /* harakat: deck */
+  --dur-micro:150ms; --dur-small:300ms; --dur-medium:500ms; --dur-large:900ms;
+  /* easing */
+  --ease-out:cubic-bezier(0.22,1,0.36,1);
+  --ease-in:cubic-bezier(0.55,0,1,0.45);
+  --ease-in-out:cubic-bezier(0.65,0,0.35,1);
+  --ease-overshoot:cubic-bezier(0.34,1.56,0.64,1);
+  --ease-back-in:cubic-bezier(0.36,0,0.66,-0.56);
+  /* shriftlar */
+  --font-display:"Bricolage Grotesque","Bahnschrift","Segoe UI",system-ui,sans-serif;
+  --font-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
+}
+
+/* Reduced motion. ?motion=force bo'lsa <html class="force-motion"> qo'yiladi va bu blok ishlamaydi. */
+@media (prefers-reduced-motion: reduce) {
+  html:not(.force-motion) *, html:not(.force-motion) *::before, html:not(.force-motion) *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

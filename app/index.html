@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aslida — prototip</title>
+<meta name="claude:search" content="Interactive phone prototype of Aslida, a Telegram mini app for finding recreation spots with verified, same-day photos and a promise score. You search, compare venues, check live status, book with a guarantee and leave a verified review. Dark green mobile UI in Uzbek with fictional demo venues.">
+<meta name="description" content="Aslida: dam olish maskanlari haqida bugungi, tasdiqlangan va kafolatlangan ma'lumot. Telegram Mini App prototipi.">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/app.css">
+</head>
+<body>
+<div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+<main class="shell" id="shell">
+  <nav class="capsule" id="capsule" aria-label="Qadamlar"></nav>
+
+  <section class="panel p1" aria-label="Hozir nima bo'lyapti">
+    <div class="notch notch-tl"><span class="p-logo" id="pLogo"></span></div>
+    <div class="p1-in">
+      <p class="mono p-k" id="p1k">Qadam 1 / 6</p>
+      <h2 class="p1-h" id="p1h">Qidirish</h2>
+      <p class="p1-c" id="p1c"></p>
+      <div class="track" id="track" aria-hidden="true"></div>
+      <p class="p1-keys mono">→ keyingi · ← oldingi · 1–6 qadam · A avto · R qayta</p>
+    </div>
+  </section>
+
+  <section class="panel p3" aria-label="Va'da balli">
+    <div class="notch notch-tr">
+      <button class="nbtn" id="btnRestart" aria-label="Qayta boshlash" title="Qayta boshlash (R)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button>
+      <button class="nbtn" id="btnAuto" aria-label="Avto-ijro" title="Avto-ijro (A)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg></button>
+    </div>
+    <p class="mono p-k">Va’da balli</p>
+    <div class="ring-wrap">
+      <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r="50" fill="none" stroke="rgb(11 26 21 / .1)" stroke-width="10"/>
+        <circle id="ringArc" cx="60" cy="60" r="50" fill="none" stroke="var(--brand)" stroke-width="10" stroke-linecap="round" pathLength="1" stroke-dasharray="0.94 1" transform="rotate(-90 60 60)"/>
+      </svg>
+      <div class="ring-num"><b id="ringNum" class="tnum">94</b><span>%</span></div>
+    </div>
+    <p class="p3-name">Ko’rfaz Oromgohi</p>
+    <p class="p3-sub"><span id="ringN" class="tnum">47</span> tasdiqlangan tashrif · 30 kun</p>
+  </section>
+
+  <section class="panel p2" aria-label="Parda ortida">
+    <p class="mono p-k">Parda ortida</p>
+    <ol class="log" id="log" aria-live="off"></ol>
+    <div class="notch notch-bl"><span class="mono demo-note">Demo · namunaviy ma’lumot · haqiqiy pul yechilmaydi</span></div>
+  </section>
+
+  <section class="panel p4" aria-label="Maskan ko'rinishi">
+    <p class="mono p-k">Maskan ko’rinishi</p>
+    <p class="p4-h">Ko’rfaz Oromgohi · <span>Aslida Biznes</span></p>
+    <ul class="owner" id="owner"></ul>
+  </section>
+
+  <div class="phone-cell" id="phoneCell">
+    <div class="phone" id="phone">
+      <div class="screen" id="screen">
+        <div class="statusbar" aria-hidden="true"><span>9:41</span><span class="sb-r"><i></i><i></i><i></i><b></b></span></div>
+        <header class="topbar">
+          <button class="tb-btn" id="tbBack" aria-label="Orqaga"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="tb-title"><span class="tb-mark" id="tbMark"></span><span><b>Aslida</b><small>mini app</small></span></div>
+          <button class="tb-btn" aria-label="Menyu"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></button>
+        </header>
+        <div class="scrs" id="scrs"></div>
+        <div class="splash" id="splash"></div>
+        <p class="demo-foot">Demo: ma’lumotlar namunaviy, maskan nomlari to’qima, AI javoblari tayyorlangan</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script src="../assets/js/motion.js"></script>
+<script src="../assets/js/logo.js"></script>
+<script src="../assets/js/scenes.js"></script>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>
